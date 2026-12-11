@@ -940,3 +940,4 @@ There is no photography in the chrome. Org logos sit in small rounded squares, a
 - Don't take colors from Space thumbnails, avatars or model logos into the palette.
 - Don't enlarge chips: `tag-chip` stays 28px and `filter-tab-active` 20px to keep sidebars dense.
 - Don't replace the 1px `{colors.hairline-soft}` rules of `top-nav` and `footer` with heavier dividers.
+
