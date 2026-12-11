@@ -736,3 +736,4 @@ Showcase and publication images are landscape crops with square corners inside t
 - Don't set body copy below 15px on marketing pages or in light weights.
 - Don't round the big publishers tiles.
 - Don't take colors from screenshots, creator sites or publication logos into the interface.
+
