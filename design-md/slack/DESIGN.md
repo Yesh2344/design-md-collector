@@ -480,3 +480,4 @@ Product UI mockups use `srcset` for desktop / tablet / mobile crops; the mobile 
 5. Default body to `{typography.body-md}`; reserve `{typography.body-lg}` for marketing leads.
 6. Keep aubergine scarce — one filled aubergine button per viewport.
 7. Pair every hero band with the pastel-mesh gradient backdrop; bare-canvas heroes read as off-brand.
+
