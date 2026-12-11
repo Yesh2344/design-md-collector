@@ -771,3 +771,4 @@ The radius scale is sober and editorial — Mistral does NOT use pill buttons. `
 - Animation/transition timings not extracted; recommend 150–200ms ease for hover/focus state transitions
 - Form validation success state not explicitly captured beyond defaults
 - Sunset stripe band gradient stops are approximations — the actual values may vary slightly across pages but the visual rhythm is consistent
+
